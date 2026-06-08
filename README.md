@@ -1,1 +1,7 @@
-# First-task-python-
+# task python program -
+.Hangman Game
+. Stock Portfolio Tracker
+
+
+
+
